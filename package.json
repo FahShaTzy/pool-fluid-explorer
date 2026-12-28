@@ -1,0 +1,23 @@
+{
+  "name": "pool-fluid-explorer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Explorable 3D swimming pool with WebGPU Position Based Fluids and playable character.",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5174",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 5174",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "three": "0.184.0"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.4",
+    "@types/three": "0.184.0",
+    "@webgpu/types": "0.1.74",
+    "typescript": "5.6.3",
+    "vite": "6.4.3"
+  }
+}
